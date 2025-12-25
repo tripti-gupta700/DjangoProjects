@@ -70,16 +70,16 @@ def show_result():
 
     if percentage >= 80:
         grade = "A"
-        badge = "🥇 GOLD BADGE"
+        badge = " GOLD BADGE"
     elif percentage >= 60:
         grade = "B"
-        badge = "🥈 SILVER BADGE"
+        badge = " SILVER BADGE"
     elif percentage >= 40:
         grade = "C"
-        badge = "🥉 BRONZE BADGE"
+        badge = " BRONZE BADGE"
     else:
         grade = "Fail"
-        badge = "❌ NO BADGE"
+        badge = " NO BADGE"
 
     result_text = (
         f"Score: {score}/{len(questions)}\n"
